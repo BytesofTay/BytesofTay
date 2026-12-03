@@ -1,6 +1,6 @@
-# Hi, I'm Tayllor Robertson 👋
+# Hi, here's some Bytes of Tay👋
 
-I build software at the intersection of backend engineering, AI, and human-centered product design. I'm studying computer science and computer engineering at Santa Monica College and looking for software engineering, AI engineering, product, and HCI internships.
+I build software at the intersection of backend engineering, AI, and human-centered product design. I'm studying computer science and computer engineering and looking for software engineering, AI engineering, product, and HCI internships.
 
 ## Projects
 
@@ -12,6 +12,5 @@ I build software at the intersection of backend engineering, AI, and human-cente
 | [LoveCode](https://github.com/BytesofTay/lovecode) | Technical-interview practice workspace | Source and documented limitations |
 | [Portfolio](https://github.com/BytesofTay/portfolio) | Project and experience showcase | Source |
 
-I'm especially interested in reliable APIs, useful AI features, and products people can understand quickly. My repositories distinguish working features from prototypes and planned work.
+I’m especially interested in artificial intelligence, machine learning, and neural networks. I enjoy exploring how these technologies can be used to build useful, human-centered software through hands-on projects.
 
-[LinkedIn](https://www.linkedin.com/in/tayllor-hazel-robertson/) · [Email](mailto:tayllor.robertson@gmail.com)
