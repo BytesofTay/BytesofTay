@@ -2,6 +2,8 @@
 
 I build software at the intersection of backend engineering, AI, and human-centered product design. I'm studying computer science and computer engineering and looking for software engineering, AI engineering, product, and HCI internships.
 
+🌐 **Website:** [bytesoftay.vercel.app](https://bytesoftay.vercel.app)
+
 ## Projects
 
 | Project | What I built | Evidence |
