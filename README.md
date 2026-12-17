@@ -13,6 +13,7 @@ I build software at the intersection of backend engineering, AI, and human-cente
 | Project | What I built | Evidence |
 | --- | --- | --- |
 | [STEM Pathfinder](https://github.com/BytesofTay/stem-pathfinder) | LA magnet-school browsing and quiz prototype with a separate FastAPI model-scoring API | [Live demo](https://stempathfinder.netlify.app/) · Python tests and CI; model scores are experimental |
+| [EaglePulse](https://github.com/BytesofTay/eaglepulse) | AI voice research desk for local newsrooms: a five-agent pipeline (Gemini + Vapi) that runs 60-second resident interviews with consent checks and turns them into a newsroom brief | Source · Next.js dashboard + FastAPI backend |
 | [Questline](https://github.com/BytesofTay/questline-habits) | Responsive React habit-game prototype with quests, rewards, and a scripted battle | Source · lint/build CI; leaderboard and matchmaking are sample flows |
 | [OutsideHabit](https://github.com/BytesofTay/outsidehabit) | SwiftUI outdoor-session tracker with local progress and rule-based prompts | Source · iOS simulator build CI; HealthKit is not connected |
 | [LoveCode](https://github.com/BytesofTay/lovecode) | Technical-interview practice workspace | Source and documented limitations |
