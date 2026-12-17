@@ -3,6 +3,7 @@
 I build software at the intersection of backend engineering, AI, and human-centered product design. I'm studying computer science and computer engineering and looking for software engineering, AI engineering, product, and HCI internships.
 
 🌐 **Website:** [bytesoftay.vercel.app](https://bytesoftay.vercel.app)
+
 🚀 **STEM Pathfinder:** [stempathfinder.netlify.app](https://stempathfinder.netlify.app/) — a bilingual app helping LA families find STEM magnet programs
 
 ## Projects
