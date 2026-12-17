@@ -6,6 +6,8 @@ I build software at the intersection of backend engineering, AI, and human-cente
 
 🚀 **STEM Pathfinder:** [stempathfinder.netlify.app](https://stempathfinder.netlify.app/) — a bilingual app helping LA families find STEM magnet programs
 
+🦅 **EaglePulse:** [github.com/BytesofTay/eaglepulse](https://github.com/BytesofTay/eaglepulse) — an AI voice research desk for local newsrooms
+
 ## Projects
 
 | Project | What I built | Evidence |
